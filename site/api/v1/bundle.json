@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "916bb851e6b1184d",
-  "timestampMs": 1797268793043,
-  "timestampIso": "2026-12-14T17:19:53.043Z",
+  "version": "41f0583c28c61b73",
+  "timestampMs": 1797268948972,
+  "timestampIso": "2026-12-14T17:22:28.972Z",
   "algorithm": "ChaCha20+SHA256+RSA2048",
-  "nonceB64": "4K9B4eW/6eiOArCq",
-  "sha256": "ad95c033fb3cce22fb9d17ac0b0129b48cd71ae1a30375d470c1ad76e296871f",
-  "cipherLen": 709,
-  "payloadB64": "39dNttpp1hGEy5EQOqbt/qwrDdksNjJB0teiPiBKyC+7goGqJ3ZWqv8yXpv9orh36rvL0WQyWiAYjZuZTnsFDm+QbVmAGidLhgEekMtsT5FPFIncBKZnmNHYCTJKFfJ8qVbRNhCVhvgZP/FVWfIPHRTtyEBf4WgH1WZegnRcO1sVEmWR2InyOQg8/RIqeVvElPee9YTJos5pidKVpBykvYmfBEW/dGpGlwwjyK5fwuaXXU3ZslJ4qfXELAufxNnvMhLTOFsl5qN/4oA+ye8DqgmPXlTHptoXpNLhnbLfnFe65SZQ7LiKun7yJAzNmtDRamaiuD+bA7gPvEpkVeTI8FSxCldIF6J1p+T5/ceMh03hHpqG03Sl7hEEyNh5MjA7enoRCXRHcMcwn93bFGhspEYN0fVbbEFpP5r4brwLqgZD0GO94Hzrr2ZlnI1ObcZSWwuJ2CdmvKPir8y1G1wPMrkEnzgUsnTfI6dj7eRo1dG21nc22dpw8VGJo/FnM5fvw8xgjbAf1/rBuRe1CaSF7kALNopNaYeucX0u61N64viTKF7+EZyS5j37SQAYbAh4JPrtErIPVlaX/njNfs8s/iV0uc7BYZvbqcCU12c3coaA4xmQ74cOPDpOHrGPOSgGH50dcypTx5D1Jhon7hROZv3bv9XG8/u+0R4ZQxhRDk29zZINfV3Wm3yelhBPojZk/xCLSS3dOrpwA/iHBBIpOvtHumd2ivkoMy0ROVrvExii55PyUGb2GOAXcCXBeAGY6zViRK86zPabYvD+g4JnBvVgCA9t8A0ztRsWN3hhdiY3lg51FfPcOBfGEFn1BKEfs/9W/xGzJVr40aRuYpkyf09/kpkUGfUweKMdpP+b4SXDvisiOYIl07JoCAGZUIG7YeZ40edFmsFdvJtIAHivX+juj4w7ejAw1jir+F85Z4hHGkOsCA==",
-  "signatureB64": "mCV783KpBB0/ROLuaH3D9dcwtsaBjSP5TLKQ5cKM+ZX1OnYvIHZZ5bvzD/B2lZQhO8a3UEi9+kR/BGPkglyYOiCZg984s8/PflZ8U/kuM3bn0MzYSjrEjiW3CnCrxbfKtC6jSmivNmOGhziSW9FGVBo//DnnnJCN9rTvwWifhwTn8v1YXqPBMbTwzBIp+v5IURcb3Y+nHTT5JUuhekQIsD3HRS6PiVMSIXf8dy5kfhd3eSaPT+FsaMdTElUqgwo2sa0zcpvkQ5BY9FidzvBNwl1yUjUZK61/onLk0hHmuOuU7v+kn7nXrOeJvzaGD4Z3WNtnZgQdl6+dU5e1AefCOQ==",
+  "nonceB64": "3SmtYNibNw8/dGFS",
+  "sha256": "c53609605656f0fa70e6e0d7ab8571a702f415e73258efcf4b4b5c49cf5c4880",
+  "cipherLen": 690,
+  "payloadB64": "o6lkx7PLiKiUwHKfEUY6aw2wEt7vvayDL9+cXtr4DJWT3klOir6HEXohfcONX3ULdh0shU4QNCIG17dviHmdVJd+B7NeHiKtI98gN0OmXDdwH1vnF5Nd4n1dGCWweKvI+PmpchzUdKTYCKbnMovQAsfeISBGuEarkXigLqNoHxUVj5z//2zqzUGuNOx7Uc5bR+qjdkHRqiidrMN+WxK1mpySWQof6Y+VxPOboPMm8igNSgs9itMqdEwiSdIh7kIbZpAXNQcDhXc0BHA2r6tmBHafmPRZ6n+9dzapB/FpCr84wqFmLXRSOdBOXkVJfn7vhDTyS+5+9OFK9nDbI7wppk0lczgvGJhhryBj1jWnUnYlpRXaEIpd5rw4+vBu29B/DI6a4RQeiMRgFq1QeyvBNAHD56v3Kvt79l+vNEMPo1c5q/8e8fg0kOzWFR4c2buIwPLWJ/aXaPbg0pV3DdWZAxP7FvY948krRCtBRHcEkLRHfSVVz3yAqugk8R3kEaIwyYeitlJpyvaCF1LfCC/fev9YhAOS3OqI7yvA44R/Ag1xztHlBAyZOFgV2BionFN+089ADctC85t2oc3CAsKW9bE+AsPISF0mcB+9nYZb2n97IZhQPbBlclly3DDI8LamHGc3mRyxZ018F3jf9BrQetgydDVBJkLInm2FZc9N/dxYs3/oUhCklKek/Q5X3m861v7kkif4nFO0LDlxkURSX2AIAA1llYxeWsdt9j+NKmFbLhu6o9FHU54ggqDPMvS34QTyC9l0mJoG4BVfcIVqT5UWY856J9uOQDbf4Cqcmi6pH+vnhY8DKKCj3RFi/bsIjVpFx0cw2Gp7dYL4vOVkJ2UVc96PtHzPc0wBT/WkD+wG4ZkQyrWOXhHByWuCu51kjRLHZK3FyPICTsJHLqVrCSpC",
+  "signatureB64": "g7CHDV8Lr/+uj4Xb5oBodlsMPtbfzTc6JVAzYIPrTPu0a+ikkknKZz7m8S1KXS0Zn5Q6Y+3RDJhrT50ynBD7rxeIaxsHL+7Oks97e0QZ7TXqlesOOrjjPhpwOIo8oHiiaqxzCUxsgFFF36iGnZOvIighE+kMDQXnKTTIxMWuYRz4peK6XN/1nsmu7PoAszvWmr5NnaylHUqcDtNte/KXy7aChkYzz4m9E8eR+h1rGH4qIPWUaPt0IAWugfNZgZDroqbkZdej6SYrN/bAzhMLJ3F1jWwjAW000dnWZhHkI8AMU5jP3hsQZY1wKsTrKu6uKgbr/S+Ms7dpYqsfwBaqFQ==",
   "note": "Static GitHub Pages payload. Authenticity verified offline via RSA-2048 public key in client; GitHub Pages performs no server-side license authentication."
 }

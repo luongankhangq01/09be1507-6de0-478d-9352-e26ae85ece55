@@ -235,6 +235,13 @@ public final class PackAutoData {
     private static byte[] encodeCore(final Properties p) throws Exception {
         final ByteArrayOutputStream baos = new ByteArrayOutputStream();
         final DataOutputStream dos = new DataOutputStream(baos);
+        writeCoreItems(dos, p);
+        writeStringArray(dos, parseStringList(p.getProperty("dauHoaThiUsers", "")));
+        dos.flush();
+        return baos.toByteArray();
+    }
+
+    private static void writeCoreItems(final DataOutputStream dos, final Properties p) throws Exception {
         dos.writeShort(Integer.parseInt(p.getProperty("itemOldBait1").trim()));
         dos.writeShort(Integer.parseInt(p.getProperty("itemOldBait2").trim()));
         dos.writeShort(Integer.parseInt(p.getProperty("itemBait").trim()));
@@ -244,9 +251,6 @@ public final class PackAutoData {
         dos.writeInt(Integer.parseInt(p.getProperty("mapEcoShop").trim()));
         dos.writeInt(Integer.parseInt(p.getProperty("ecoShopX").trim()));
         dos.writeInt(Integer.parseInt(p.getProperty("ecoShopY").trim()));
-        writeStringArray(dos, parseStringList(p.getProperty("dauHoaThiUsers", "")));
-        dos.flush();
-        return baos.toByteArray();
     }
 
     private static byte[] encodeFarm(final Properties p) throws Exception {
@@ -342,7 +346,7 @@ public final class PackAutoData {
         }
 
         // Core items & shop + KCX jewel module
-        dos.write(encodeCore(core));
+        writeCoreItems(dos, core);
         dos.write(encodeKcx(kcx));
 
         // Zone limits & fishing spots

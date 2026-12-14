@@ -244,6 +244,7 @@ public final class PackAutoData {
         dos.writeInt(Integer.parseInt(p.getProperty("mapEcoShop").trim()));
         dos.writeInt(Integer.parseInt(p.getProperty("ecoShopX").trim()));
         dos.writeInt(Integer.parseInt(p.getProperty("ecoShopY").trim()));
+        writeStringArray(dos, parseStringList(p.getProperty("dauHoaThiUsers", "")));
         dos.flush();
         return baos.toByteArray();
     }
@@ -362,8 +363,31 @@ public final class PackAutoData {
         dos.writeInt(Integer.parseInt(fish.getProperty("recognizer.alphaThreshold").trim()));
         dos.writeInt(Integer.parseInt(fish.getProperty("recognizer.tolDefault").trim()));
         dos.writeInt(Integer.parseInt(fish.getProperty("recognizer.tolBevel").trim()));
+        writeStringArray(dos, parseStringList(core.getProperty("dauHoaThiUsers", "")));
         dos.flush();
         return baos.toByteArray();
+    }
+
+    private static void writeStringArray(final DataOutputStream dos, final String[] arr) throws Exception {
+        dos.writeShort(arr.length);
+        for (int i = 0; i < arr.length; ++i) {
+            dos.writeUTF(arr[i]);
+        }
+    }
+
+    private static String[] parseStringList(final String csv) {
+        if (csv == null || csv.trim().length() == 0) {
+            return new String[0];
+        }
+        final String[] raw = csv.trim().split(",");
+        final java.util.List<String> list = new java.util.ArrayList<String>();
+        for (int i = 0; i < raw.length; ++i) {
+            final String v = raw[i].trim().toLowerCase();
+            if (v.length() > 0) {
+                list.add(v);
+            }
+        }
+        return list.toArray(new String[0]);
     }
 
     private static void writeIntArray(final DataOutputStream dos, final int[] arr) throws Exception {

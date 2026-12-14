@@ -1,0 +1,8 @@
+# Private keys, master secrets, and plaintext staging data must NEVER be committed
+private-keys/
+local-source/
+build/
+*.key
+*.der
+*.pem
+*.secret

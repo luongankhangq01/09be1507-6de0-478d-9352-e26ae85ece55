@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "version": "a93b4f61bd41654a",
+  "timestampMs": 1797265399591,
+  "timestampIso": "2026-12-14T16:23:19.591Z",
+  "hosting": "GitHub Pages static HTTP GET only (no server-side license authentication)",
+  "autoBundleBinary": "api/v1/auto-bundle.bin",
+  "autoBundleJson": "api/v1/bundle.json",
+  "autoBundleBytes": 1011,
+  "autoBundleSha256": "d4ab3cbd5e106d4dc5075b55b407ce23f828e92b6c22fcc4b9bbd047e8259319",
+  "autoBundleSignatureB64": "fDY5BTd3FiHTYjcQ5keLW9zyvr/6am5HK7D54Vnf6o1/YABlXKexcHXmxY1ofc4pX1hnc5vAwCutNGzFHxRP+u1EURK8OLirNRyWuJqseATlITYgQ/zQBBbN6TzT2i435eSW/meBcqXLbvITSahlp7ivny29F6EKjKYXs2kXsHEcAu2eQcXyZLOA8b280UM/G6M8/JL5qHyOf3IykNCs6ITmfIFOqD8teidkduYmqWGjzIx9ioDLwSNiXuU7inMyN/5Ee/8qdNAXfULJsFhg/MQQxYJhxNkU2V/w0dKz2NjCgcCV0AkSeqbfyfmRVxGKsOgQbxIKsV4bbxAbETx6yw==",
+  "rsaPublicKeySha256": "a7993276c3c67d339fcf46038b024ea14bd9af248d9de40f1bd5a5af66eb46fb",
+  "modules": {
+    "core": {
+      "json": "modules/core.json",
+      "binary": "modules/core.bin",
+      "sha256": "f2ebdad8bc787736524736305a66d21e27882e0d3d6cd1dd0ebe45838bf057e8",
+      "cipherSize": 24,
+      "signatureB64": "gxaGvvfXRWrOKKO/xQIl4/CkbT3ANdzAU2ilwD+eo/+wHehFNBXv/slm4KkcAWvCzhPg+SjaDr6rLBPrLPc4cqdxZEj8ylmrWpavo0W5U514iqjTW1Ix985xesp4cd9i3/RI9E/RtWGze6jpo5xAMxawoeLTXQmXxRFVJsldtyD6p/BxDS1yzL2VY5So6d+9p4c0WBUxGBUCknLn3we9xrIM6O8FTldq1l9AVyWxmP3XHwBquMEUtm8Vsu7/MdJ5+7L3m6FLtIwReiXsitPlhELQrpV0VKPISvMxT+sHRDMKEx2OiCoeL4AdRePEVmnJyZAxhBHNx8PazKv7d+9bVg=="
+    },
+    "farm": {
+      "json": "modules/farm.json",
+      "binary": "modules/farm.bin",
+      "sha256": "2471addf3360d5657461ef5eae56de0b7a90b9b9fb10ab08c216ea19c501ac61",
+      "cipherSize": 251,
+      "signatureB64": "N/yp8FjZAdvSQS1pXPkgHOmr6r1xT/6XvcdavkUy+X+iLi7xqpnr/CP1ZmPKiZzp1G0Qy2OkugCGXOpxQOr/c1nKpDgA5UgvcEe6BzZJjNyRqRIC6he5sQaas/XPofsuMve1e4hKExCKSQCEdxsWYjYuVZkQZO42DOD92qOCVfUXtmc9mjOr0BOv82pe75U0Dy8uj4vbA2deHuQXaobH3X8ok9+OSZTeRWEwwQI74NvyojqbYLk7aH9XPOHOw6b6243Wm7kS9OcYuMsXAedQ9QKJzBuxsTioD87oJU0XchALyqB7B5GdL+lejsKjaiw+aqX2whPW55qdR00QMYpOVA=="
+    },
+    "fish": {
+      "json": "modules/fish.json",
+      "binary": "modules/fish.bin",
+      "sha256": "5a5873125afe992a5fa67550ab85b71db2204ae6f248d88a8b070bffdb68f884",
+      "cipherSize": 360,
+      "signatureB64": "gDCk/Y9VmefxoJGm+mi3Q8lzmUKKKYsmRzxv9JR3j+ak69A4ciaODIjrOrWKEJ0iKDk3X3FmLGlRSe87TDL54IujqUqmA7EYs8e6Oq5S4IdofE/oxp6V5cX/ciF2AQm9tVAQZBqM+Mu6kiEQgRUdahhkLu4EosGa8+Lh22eDsQtCpC9rC9wrG7ASivOeNkqrhYdslkFleFlmLLQLybQnM5yImXb7GRI4DxcA9MbY2jv8IOoymTxR67jBqMEqPMCRnL7k6TRMamTg0wuW6aYjY7XMrZJ5s1Zsodu1rmPLO2wMHShOK6vp8FPAu8DqhQ2AK4EZ7cOLw0otnrzMM70nVg=="
+    },
+    "kcx": {
+      "json": "modules/kcx.json",
+      "binary": "modules/kcx.bin",
+      "sha256": "d1c509fa572f60563cb83a210ad30000b55edd9cc47b8544de6abb5f1df7ebcf",
+      "cipherSize": 32,
+      "signatureB64": "AG2TzjHLFQ5Xv11oXkBndnVJk39IzhHXqpvDmL4Zx0IkxCR60xAD8nXaaX4aO/j64mBXYEspK8i7ixZfNGW71j6ICogwgGIiZ3dXTRE92K1oGNLiE+nfMhNiFVUTWsP2/qPDYHVFAPih3QcezJ5Wp61+Oj+92bOIahUWXMrn+GD77dcf4EfTZpKcWA4NURKgzvTVxi9ZynmM+q5jfyfoP2JuOchQ+vh7F4EjSUrP99vIsCirGy8miezPqZmH2WYKIrht+MdUx6cD2x3Zt33q26APka/3gvDtfyF45lh/OTtrUepEygFquAN8nx8Ge9uxMyx+lG1nP+0aTpmsFRx33Q=="
+    }
+  }
+}

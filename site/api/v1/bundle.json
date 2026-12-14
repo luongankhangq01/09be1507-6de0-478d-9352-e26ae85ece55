@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "version": "a93b4f61bd41654a",
+  "timestampMs": 1797265399591,
+  "timestampIso": "2026-12-14T16:23:19.591Z",
+  "algorithm": "ChaCha20+SHA256+RSA2048",
+  "nonceB64": "Ld51XH4P7ItuR76c",
+  "sha256": "d4ab3cbd5e106d4dc5075b55b407ce23f828e92b6c22fcc4b9bbd047e8259319",
+  "cipherLen": 671,
+  "payloadB64": "9tFNxd2X3xowEV3TrC2lpi01YJJDbRv9z38Cz90BXjl8CRBtdLS08O1+lMQa9wurLKI5zuyxDmlRdFPbbARZABF45q4BWa5zCmAMTSp3W7SkhuhepPIuR15KDL2bNL7AEEJtFxebky2YygORFUXyqJP8Hvo7QTQ/wZ4BeWRsMKAzkzRbBO2OK3aqB60g4NrvJZW04IUAEzM8Ar+YMK8LkAazgoqRhQpJgoMlueK5AwD9YBGwh0sg2jUxUHWt89c1Yksz7IC1wTEzK6/aki9yNFhVLsC/sZ/qzQzDP5RmCnOZcbKRWVbEZjvMPLzK8beoW254Qh8Oz3ZDALyCPOXynGYXZIXd/c+cPQcMxMMaM5oqMS4GqV6Nenu/5bAL9E+4Drvae51qnTEV+GX9G51xIL07EFx30rhFLl92j6bpPfvn/0BU68nm8yku9NWGvvWQs071bixC0uwJefdK0kkWg2I60i1HzcRfAs33b/ihYg8fwFymOEIv/dzZyS833ivtmmvdIVukR8IFWclQi3AQWK0SuXx1YVRYRg5pOQeJaweYWK230h45XN5MBom44rMbIUMTo0FN5kkbZaQ4W92Q3jFyM1bAKc2l3ljOM+Va2jDY529KhTceh1tKlNOMfAme1LYU315OolKHwwQZbOTWaWjv2yKxpYfPrxhGYCm31X2zSzXkQaKpxRjDUpV/zJQPKNir/lJuuGqLNsIwfjy4twdpTOJVqMPUpb0Lqvtly3yJ+TCG9KKhJDx/BidXoA+6ewXanslMe+S5nEl4EAj0AjL0bGBMKu1nKnJGaj5vBEyEv0C2Ia85OCyBjlaobg6qmicCTj76SzqnrdHMksGHTUGZC5hDJEJ8IGgKKAmiyof9sgWkPlHjuVKwOWlvqco=",
+  "signatureB64": "fDY5BTd3FiHTYjcQ5keLW9zyvr/6am5HK7D54Vnf6o1/YABlXKexcHXmxY1ofc4pX1hnc5vAwCutNGzFHxRP+u1EURK8OLirNRyWuJqseATlITYgQ/zQBBbN6TzT2i435eSW/meBcqXLbvITSahlp7ivny29F6EKjKYXs2kXsHEcAu2eQcXyZLOA8b280UM/G6M8/JL5qHyOf3IykNCs6ITmfIFOqD8teidkduYmqWGjzIx9ioDLwSNiXuU7inMyN/5Ee/8qdNAXfULJsFhg/MQQxYJhxNkU2V/w0dKz2NjCgcCV0AkSeqbfyfmRVxGKsOgQbxIKsV4bbxAbETx6yw==",
+  "note": "Static GitHub Pages payload. Authenticity verified offline via RSA-2048 public key in client; GitHub Pages performs no server-side license authentication."
+}

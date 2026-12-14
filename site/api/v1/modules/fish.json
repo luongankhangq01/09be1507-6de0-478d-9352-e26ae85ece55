@@ -1,0 +1,12 @@
+{
+  "module": "fish",
+  "version": "a93b4f61bd41654a",
+  "timestampMs": 1797265399591,
+  "timestampIso": "2026-12-14T16:23:19.591Z",
+  "algorithm": "ChaCha20+SHA256+RSA2048",
+  "nonceB64": "kJGasN6k3gnDwQx2",
+  "sha256": "5a5873125afe992a5fa67550ab85b71db2204ae6f248d88a8b070bffdb68f884",
+  "payloadSize": 360,
+  "payloadB64": "oLpnQYejUMUg30J3VK++NzhdWWf4s/KSOqEm7uG83L0WXOE05xJ0XE9Xt3JsbkUUmD0iM64Lbveob/WSUYx6H7VCgGx46I4nkbJa2rok+BSpv/FWhqQdwR0jdoS7HKstLe/i/CdeoNpMWak+GB1Pr7txIYmFfqu/MId6vvP48NXM263uHx9rXj7oRgzzlMVvtxQnmqAtV/BYLtyrZSjv/Wsvw2vJClrxjFs+Jdt+vPvATyqOmvaTilCOlZix+G2I+bgpS2ut+QOaBA33Fr8aIznrHBvcR5pCQ3OpPtaZwtdjHRU1b8Ipyf/QFsVn7Pepv+5MWcORy/jWoeMb1J7dbL0mc6QhUJF+k90MJst6mHr++zWPEtTJxspFjO4fPPc/aG7ah5r6Upj7hTkTGMEPK9GuVGhaV9KkXqIqnWWfsFIbLZliyGce0+jGb/Q5BI7VZB5yiW82Y8LB1T+osSwH5IiuOW8mciH8",
+  "signatureB64": "gDCk/Y9VmefxoJGm+mi3Q8lzmUKKKYsmRzxv9JR3j+ak69A4ciaODIjrOrWKEJ0iKDk3X3FmLGlRSe87TDL54IujqUqmA7EYs8e6Oq5S4IdofE/oxp6V5cX/ciF2AQm9tVAQZBqM+Mu6kiEQgRUdahhkLu4EosGa8+Lh22eDsQtCpC9rC9wrG7ASivOeNkqrhYdslkFleFlmLLQLybQnM5yImXb7GRI4DxcA9MbY2jv8IOoymTxR67jBqMEqPMCRnL7k6TRMamTg0wuW6aYjY7XMrZJ5s1Zsodu1rmPLO2wMHShOK6vp8FPAu8DqhQ2AK4EZ7cOLw0otnrzMM70nVg=="
+}

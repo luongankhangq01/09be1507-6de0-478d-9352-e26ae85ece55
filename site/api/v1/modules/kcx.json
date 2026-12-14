@@ -1,0 +1,12 @@
+{
+  "module": "kcx",
+  "version": "a93b4f61bd41654a",
+  "timestampMs": 1797265399591,
+  "timestampIso": "2026-12-14T16:23:19.591Z",
+  "algorithm": "ChaCha20+SHA256+RSA2048",
+  "nonceB64": "sbIqoY7NQ4T5hPm0",
+  "sha256": "d1c509fa572f60563cb83a210ad30000b55edd9cc47b8544de6abb5f1df7ebcf",
+  "payloadSize": 32,
+  "payloadB64": "fbu8Oi+JLVBg1+1gUUzPyA9zC3rtNLPav2zgut/SQtg=",
+  "signatureB64": "AG2TzjHLFQ5Xv11oXkBndnVJk39IzhHXqpvDmL4Zx0IkxCR60xAD8nXaaX4aO/j64mBXYEspK8i7ixZfNGW71j6ICogwgGIiZ3dXTRE92K1oGNLiE+nfMhNiFVUTWsP2/qPDYHVFAPih3QcezJ5Wp61+Oj+92bOIahUWXMrn+GD77dcf4EfTZpKcWA4NURKgzvTVxi9ZynmM+q5jfyfoP2JuOchQ+vh7F4EjSUrP99vIsCirGy8miezPqZmH2WYKIrht+MdUx6cD2x3Zt33q26APka/3gvDtfyF45lh/OTtrUepEygFquAN8nx8Ge9uxMyx+lG1nP+0aTpmsFRx33Q=="
+}

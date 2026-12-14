@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Avatar Auto Data - Static Encrypted CDN</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2937; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
+    .note { background: #fef3c7; border-left: 4px solid #d97706; padding: 12px 16px; margin: 16px 0; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Avatar Auto Data Static Distribution</h1>
+  <p>Static GitHub Pages endpoint hosting encrypted and RSA-2048 signed Auto configuration modules for Java ME clients.</p>
+  <div class="note">
+    <strong>Security Model Notice:</strong> GitHub Pages is a static HTTP GET CDN only. It verifies payload authenticity via offline RSA-2048 signatures and ChaCha20 encryption, and does <strong>not</strong> perform server-side license or user authentication.
+  </div>
+  <h2>Stable GET Endpoints</h2>
+  <ul>
+    <li>Complete encrypted binary bundle (single startup GET): <a href="api/v1/auto-bundle.bin"><code>api/v1/auto-bundle.bin</code></a></li>
+    <li>Complete JSON bundle wrapper: <a href="api/v1/bundle.json"><code>api/v1/bundle.json</code></a></li>
+    <li>Signed manifest &amp; module index: <a href="api/v1/manifest.json"><code>api/v1/manifest.json</code></a></li>
+  </ul>
+  <h2>Independent Modules</h2>
+  <ul>
+    <li>Core module: <a href="api/v1/modules/core.json"><code>core.json</code></a> / <a href="api/v1/modules/core.bin"><code>core.bin</code></a></li>
+    <li>Farm module: <a href="api/v1/modules/farm.json"><code>farm.json</code></a> / <a href="api/v1/modules/farm.bin"><code>farm.bin</code></a></li>
+    <li>Fish module: <a href="api/v1/modules/fish.json"><code>fish.json</code></a> / <a href="api/v1/modules/fish.bin"><code>fish.bin</code></a></li>
+    <li>KCX module: <a href="api/v1/modules/kcx.json"><code>kcx.json</code></a> / <a href="api/v1/modules/kcx.bin"><code>kcx.bin</code></a></li>
+  </ul>
+</body>
+</html>

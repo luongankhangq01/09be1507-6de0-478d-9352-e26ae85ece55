@@ -1,0 +1,12 @@
+{
+  "module": "core",
+  "version": "a93b4f61bd41654a",
+  "timestampMs": 1797265399591,
+  "timestampIso": "2026-12-14T16:23:19.591Z",
+  "algorithm": "ChaCha20+SHA256+RSA2048",
+  "nonceB64": "p2QCNbQvv0BPMv1r",
+  "sha256": "f2ebdad8bc787736524736305a66d21e27882e0d3d6cd1dd0ebe45838bf057e8",
+  "payloadSize": 24,
+  "payloadB64": "yM2BXqYcGDoDJpkt2NZPOF9VOgep38xs",
+  "signatureB64": "gxaGvvfXRWrOKKO/xQIl4/CkbT3ANdzAU2ilwD+eo/+wHehFNBXv/slm4KkcAWvCzhPg+SjaDr6rLBPrLPc4cqdxZEj8ylmrWpavo0W5U514iqjTW1Ix985xesp4cd9i3/RI9E/RtWGze6jpo5xAMxawoeLTXQmXxRFVJsldtyD6p/BxDS1yzL2VY5So6d+9p4c0WBUxGBUCknLn3we9xrIM6O8FTldq1l9AVyWxmP3XHwBquMEUtm8Vsu7/MdJ5+7L3m6FLtIwReiXsitPlhELQrpV0VKPISvMxT+sHRDMKEx2OiCoeL4AdRePEVmnJyZAxhBHNx8PazKv7d+9bVg=="
+}

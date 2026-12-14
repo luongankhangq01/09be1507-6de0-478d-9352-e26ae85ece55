@@ -10,7 +10,7 @@ Independent static HTTP GET distribution project for encrypted & digitally signe
 
 ## Published GET Endpoints
 
-Assuming GitHub Pages base URL `https://<username>.github.io/<repo>/`:
+Assuming GitHub Pages base URL `https://luongankhangq01.github.io/09be1507-6de0-478d-9352-e26ae85ece55/`:
 
 | Endpoint | Description |
 | --- | --- |
@@ -38,7 +38,7 @@ Assuming GitHub Pages base URL `https://<username>.github.io/<repo>/`:
 
 ## Initial Repository Setup
 
-1. Create a public GitHub repository (e.g. `avatar-auto-data-pages`) and enable **Settings -> Pages -> Source: GitHub Actions**.
+1. Repository: `https://github.com/luongankhangq01/09be1507-6de0-478d-9352-e26ae85ece55` with **Settings -> Pages -> Source: GitHub Actions**.
 2. Push this repository (`main` branch).
-3. Update `Auto-Data-Url` in the Java ME `.jad` (or default constant in `AutoSecurityClient.java`) to `https://<username>.github.io/<repo>/api/v1/auto-bundle.bin`.
+3. Update `Auto-Data-Url` in the Java ME `.jad` (or default constant in `AutoSecurityClient.java`) to `https://luongankhangq01.github.io/09be1507-6de0-478d-9352-e26ae85ece55/api/v1/auto-bundle.bin`.
 4. Note for J2ME emulators: GitHub Pages enforces HTTPS (TLS 1.2+). Modern emulators (`KEmulator`, `MicroEmulator`, Android `J2ME Loader`) connect directly over `https://`; legacy Sun WTK 2.5.2 (TLS 1.0 only) requires testing against a local static HTTP server (`http://127.0.0.1:<port>/api/v1/auto-bundle.bin`) via JAD `Auto-Data-Url`.

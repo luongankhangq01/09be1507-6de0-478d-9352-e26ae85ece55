@@ -1,12 +1,12 @@
 {
   "module": "kcx",
   "version": "a93b4f61bd41654a",
-  "timestampMs": 1797265399591,
-  "timestampIso": "2026-12-14T16:23:19.591Z",
+  "timestampMs": 1797267971317,
+  "timestampIso": "2026-12-14T17:06:11.317Z",
   "algorithm": "ChaCha20+SHA256+RSA2048",
-  "nonceB64": "sbIqoY7NQ4T5hPm0",
-  "sha256": "d1c509fa572f60563cb83a210ad30000b55edd9cc47b8544de6abb5f1df7ebcf",
+  "nonceB64": "e+9Ia5eT0ZrDCUWD",
+  "sha256": "3c9e000e5c77068e93d326547159c0f2e7c758e117ffa942c25003892e196095",
   "payloadSize": 32,
-  "payloadB64": "fbu8Oi+JLVBg1+1gUUzPyA9zC3rtNLPav2zgut/SQtg=",
-  "signatureB64": "AG2TzjHLFQ5Xv11oXkBndnVJk39IzhHXqpvDmL4Zx0IkxCR60xAD8nXaaX4aO/j64mBXYEspK8i7ixZfNGW71j6ICogwgGIiZ3dXTRE92K1oGNLiE+nfMhNiFVUTWsP2/qPDYHVFAPih3QcezJ5Wp61+Oj+92bOIahUWXMrn+GD77dcf4EfTZpKcWA4NURKgzvTVxi9ZynmM+q5jfyfoP2JuOchQ+vh7F4EjSUrP99vIsCirGy8miezPqZmH2WYKIrht+MdUx6cD2x3Zt33q26APka/3gvDtfyF45lh/OTtrUepEygFquAN8nx8Ge9uxMyx+lG1nP+0aTpmsFRx33Q=="
+  "payloadB64": "s7c1s/R+bmD4pfy6OyjDnOiV1XhjU3U0zKXq5Ccc4dQ=",
+  "signatureB64": "wr3HlyAj84EEFhAfcP4bJ8BdqE697Uoq1qbfVrUe2l9KhBmFCyQOuQUWLbUzYtgT6CpkD3RHXM3ck6miJSIwrC9d91MbyHAS3x0B1kD4i4nX5T4UswgK6GhwxT0poyHtc16iVhSdjmWdzi/2nl4dLq6jmdbaJUyc6KFk3MvF/xWavvRL4324ueOUZ9xOjRxg6hsD4CmL2nvD49nZNcA9usKi2qAbAd5coIzHLu73lSGhbG1nJVOdHY6Isc8beO8OYatjywPMSSWhZDm0SnbUWSkpJsUv0eIta7UzRL4TBIlfAZRknO6MJ3CqrHwoHmWFvpg4ZKZEZ9YNFHwdXSU3Lw=="
 }
